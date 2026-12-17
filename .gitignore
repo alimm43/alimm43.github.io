@@ -1,0 +1,6 @@
+# Keep raw high-bitrate video masters local; deploy web-optimized assets/videos/
+/VIDEOS/
+/A RESUMECV.docx
+/.impeccable/
+.DS_Store
+Thumbs.db
